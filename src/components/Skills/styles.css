@@ -1,0 +1,24 @@
+.skills-table {
+  border-collapse: collapse;
+  border: 1px solid #e6e6e6;
+}
+
+.skills-table-row {
+  border: 1px solid #e6e6e6;
+}
+
+.skills-table-cell-skill,
+.skills-table-cell-ability,
+.skills-table-cell-bonus {
+  padding: 0.4rem;
+  text-align: left;
+}
+
+#skills-table-proficient {
+  font-weight: bold;
+}
+
+.skills-table-cell-ability,
+.skills-table-cell-bonus {
+  text-align: right;
+}
